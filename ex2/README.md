@@ -1,4 +1,4 @@
-# 日地月运动模型 - 增强版 (Sun-Earth-Moon System with Textures & Lighting)
+# 日地月运动模型 - 增强版 (Sun-Earth-Moon System with Textures & Lighting)  gpt写了一个md,可能说的有点不像人话（）
 
 一个使用 OpenGL 3.3+ 实现的日地月三体运动系统动画程序，支持纹理贴图和多光源照明。
 
